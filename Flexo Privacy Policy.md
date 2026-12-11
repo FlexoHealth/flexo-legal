@@ -20,7 +20,6 @@ This policy explains what information we collect, how we use it, who we share it
 
 - Workout activity: nodes and ranks you complete, exercises done, and your progress.
 - Subscription status: whether you have Flexo Pro, a free trial, or a free account.
-- Voice input: if you turn on voice rep counting, Flexo uses your microphone and your device's speech recognition to count your reps. We do not record or store the audio. Apple or Google may process your speech to turn it into text.
 
 **Information collected automatically**
 
@@ -48,7 +47,6 @@ We do not sell your personal information, and Flexo does not show ads.
 We share information only with service providers that help us run Flexo, and only as needed:
 
 - Sign-in providers: Apple or Google, if you choose to sign in with them.
-- Speech recognition: Apple or Google, which turn your speech into text when you use voice rep counting.
 - Hosting and database providers: Supabase, which hosts our database and handles sign-in.
 - Analytics and crash reporting: providers we may add as Flexo grows. If we add one, we will update this policy.
 - Subscription and billing: Apple App Store and Google Play, and a subscription management service if we use one.
@@ -63,7 +61,7 @@ We keep your information while your account is active. When you delete your acco
 
 You can access, correct, or delete your information, and withdraw consent for optional uses. To do this, use the settings in the app or email flexo.support@gmail.com. Depending on where you live (for example Canada, the EU or UK, or California), you may have additional rights, such as data portability, objecting to certain processing, or complaining to your local privacy regulator. We will respond within the time the law requires.
 
-You can turn off notifications and microphone access in your device settings at any time.
+You can turn off notifications in your device settings at any time.
 
 ## 7. Security
 
